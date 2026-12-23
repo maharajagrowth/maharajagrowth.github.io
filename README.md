@@ -1,2 +1,2 @@
-# viddmaha.github.io
+# maharajagrowth
 Official website of Maharaja Growth
